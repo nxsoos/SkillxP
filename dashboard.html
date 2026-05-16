@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manager Dashboard | SkillXP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav-shell" aria-label="Main navigation"><a class="brand" href="index.html"><span class="brand-mark">SX</span><span>SkillXP</span></a><button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button><div class="nav-links" data-nav-links><a href="index.html">Home</a><a href="how-it-works.html">How It Works</a><a class="active" href="dashboard.html">Dashboard</a><a href="employee-task.html">Task Page</a><a href="performance.html">Performance</a><a href="ai-insights.html">AI Insights</a><a href="pricing.html">Pricing</a></div></nav></header>
+  <main>
+    <section class="page-hero section-band"><div class="section-inner narrow reveal"><p class="eyebrow">Manager Dashboard</p><h1>Create practical growth paths for every employee</h1><p class="hero-subtitle">A focused dashboard for adding employees, selecting skills, creating tasks, and reviewing team progress.</p></div></section>
+    <section class="section-band dark-band">
+      <div class="section-inner dashboard-grid">
+        <div class="dashboard-mockup reveal">
+          <div class="mockup-header"><strong>Team Skills Board</strong><span>Live</span></div>
+          <div class="form-grid">
+            <label>Add Employee<input type="text" value="Sara Ahmed"></label>
+            <label>Select Skills<select><option>Problem Solving</option><option>Data Analysis</option><option>Client Communication</option></select></label>
+            <label>Add Custom Skill<input type="text" value="Product Thinking"></label>
+            <label>Create Task<input type="text" value="Analyze onboarding friction"></label>
+          </div>
+          <div class="team-progress"><div class="progress-line"><span>View Team Progress</span><strong>84%</strong></div><div class="progress-track"><span style="width: 84%"></span></div><div class="people-row"><span>SA</span><span>MK</span><span>LN</span><span>YR</span></div></div>
+        </div>
+        <div class="feature-stack reveal">
+          <article><h3>Skill library</h3><p>Managers can pick existing role skills or add custom skills that match company language.</p></article>
+          <article><h3>Task builder</h3><p>Create practical assignments with clear instructions, deadline, expected output, and evaluation criteria.</p></article>
+          <article><h3>Team progress</h3><p>View which employees are improving, where work quality is dropping, and who needs coaching.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section-band"><div class="section-inner cta-panel reveal"><h2>Send a task to an employee</h2><p>Preview the employee task experience and see how submitted work is captured.</p><a class="btn btn-primary" href="employee-task.html">View Task Page</a></div></section>
+  </main>
+  <footer class="site-footer"><div class="section-inner footer-inner"><a class="brand" href="index.html"><span class="brand-mark">SX</span><span>SkillXP</span></a><p>Practical training. Measurable progress. Smarter teams.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
